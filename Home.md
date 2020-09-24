@@ -20,3 +20,5 @@ The root package name is expected to be the same as the project’s Maven artifa
 ## LICENSE
 
 The project is expected to be licensed under ASL 2.0. (TO BE CONFIRMED)
+
+Are direct edits lost?
