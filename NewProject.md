@@ -16,7 +16,7 @@ mvn io.quarkus:quarkus-maven-plugin:create-extension -U \
 -DgroupId=io.quarkiverse.theext -DextensionId=the-ext
 ```
 2. Create a repository named `quarkus-the-ext` and push the new code
-3. Create a `quarkus-the-ext` team and invite the maintainers. Add to the project with **Write** permissions
+3. Create a `quarkiverse-the-ext` team and invite the maintainers. Add to the project with **Write** permissions
 4. Create an issue in the repository to trigger the all-contributors bot and automatically update the README.md by commenting on the issue (eg. https://github.com/quarkiverse/quarkus-freemarker/issues/9)
 5. Enable the extension in the [Quarkus Ecosystem-CI](https://github.com/quarkusio/quarkus-ecosystem-ci) by creating an issue in the [Quarkiverse](https://github.com/quarkiverse/quarkiverse) repository and referencing it in the `info.yaml` file.
 6. Add the extension documentation repository to the [Quarkiverse Documentation](https://github.com/quarkiverse/quarkiverse-docs/blob/main/antora-playbook.yml#L7) Antora descriptor.
