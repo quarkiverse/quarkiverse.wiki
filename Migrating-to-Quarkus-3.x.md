@@ -3,7 +3,7 @@
 [Quarkus 3 is on the way](https://quarkus.io/blog/road-to-quarkus-3/), and it has breaking changes. 
 These changes will affect extensions, so extension maintainers should be prepared.
 
-Don't worry, we have a script that automates most (if not all) of the migration that works for applications... and extensions.
+Don't worry, we have [an upgrade script](#upgrade) that automates most (if not all) of the migration that works for applications... and extensions.
 
 # Known breakers
 
