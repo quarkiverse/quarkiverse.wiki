@@ -8,7 +8,7 @@ The core team can then decide if the extension should belong to core or as a Qua
 
 Once the lead maintainers are identified (their GitHub accounts), a pull-request is created in the [Quarkiverse DevOps repository](https://github.com/quarkiverse/quarkiverse-devops) with the data provided in a [`.tf` file](https://github.com/quarkiverse/quarkiverse-devops#workflow-for-new-repositories) (existing Quarkiverse members can do this without waiting for any Quarkiverse org owner).
 
-| :exclamation:  IMPORTANT   |
+| ❗  IMPORTANT   |
 |----------------------------|
 If you need to change any setting in the repository (give push permissions to anyone, enable a GitHub app, etc.), make sure you perform these changes in the repository's `.tf` file. Changes performed in the GitHub UI directly can be discarded at any time without notice. The GitHub Provider syntax can be found [here](https://registry.terraform.io/providers/integrations/github/latest/docs). 
 
